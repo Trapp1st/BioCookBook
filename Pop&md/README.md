@@ -57,3 +57,18 @@ for p in 4 5 6; do echo "== p$p"; sort -k5,5nr RF53_m3M5n6_p${p}/miss.imiss | he
 ¿Qué se observó?
 
 `-p 6` mostró un menor número de individuos con datos faltantes.
+
+### Datos faltantes por individuo (`-p 6`)
+
+| INDV | SNPs_evaluados | N_GENO_FILTERED | N_MISS | F_MISS |
+|---|---|---|---|---|
+| AN4 | 10,967 | 0 | 3,819 | 0.348 |
+| LI15 | 10,967 | 0 | 3,581 | 0.327 |
+| PS3 | 10,967 | 0 | 3,566 | 0.325 |
+| EP24 | 10,967 | 0 | 2,727 | 0.249 |
+| BS2 | 10,967 | 0 | 2,725 | 0.248 |
+| IA31 | 10,967 | 0 | 2,390 | 0.218 |
+| PS9 | 10,967 | 0 | 2,176 | 0.198 |
+| PS11 | 10,967 | 0 | 2,125 | 0.194 |
+| PS4 | 10,967 | 0 | 1,915 | 0.175 |
+| EP1 | 10,967 | 0 | 1,576 | 0.144 |
