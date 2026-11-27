@@ -1,6 +1,6 @@
 ## Post-optimización de parámetros
 
-[Stacks~populations]([https://devonderaad.github.io/RADstackshelpR/index.html](https://catchenlab.life.illinois.edu/stacks/comp/populations.php))
+[Stacks~populations](https://devonderaad.github.io/RADstackshelpR/index.html](https://catchenlab.life.illinois.edu/stacks/comp/populations.php)
 
 Corremos un populations con filtros:
 
