@@ -19,6 +19,23 @@ Where
 - `--write-single-snp` restringe el análisis a solamente el primer SNP por locus
 - `--vcf` el output de los SNPs y haplotipos en formato de llamado de variantes xd (VCF)
 
+Para checar número de loci y SNPs por cada -p:
+
+```bash
+grep -H "^Kept" populations/RF53_m3M5n6_p*/populations.log
+```
+
+**Results**
+
+`m3M5n6`, 53 individuos
+*Conforme baja -p, sube los loci y SNPs
+
+| `-p` | Loci conservados | SNPs (sitios variantes) |
+|---|---|---|
+| 6 | 16,921 | 10,967 |
+| 5 | 29,951 | 20,522 |
+| 4 | 41,172 | 28,995 |
+
 ---
 
 ## VCF tools
