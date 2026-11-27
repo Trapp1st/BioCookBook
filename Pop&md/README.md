@@ -29,7 +29,8 @@ grep -H "^Kept" populations/RF53_m3M5n6_p*/populations.log
 **Results**
 
 `m3M5n6`, 53 individuos
-*Conforme baja -p, sube los loci y SNPs
+
+*Conforme baja -p, sube los loci y SNPs*
 
 | `-p` | Loci conservados | SNPs (sitios variantes) |
 |---|---|---|
