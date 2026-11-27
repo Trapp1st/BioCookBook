@@ -2,6 +2,10 @@
 
 [Stackspopulations](https://catchenlab.life.illinois.edu/stacks/comp/populations.php)
 
+El catálogo y el SNP calling de `gstacks` se hicieron con 53 individuos. `Populations` filtra, esto valida el dataset final.
+
+Entonces...
+
 Corremos un populations con filtros:
 
 ```bash
@@ -74,5 +78,6 @@ Los datos faltantes suben al bajar `-p`.
 | PS11 | 10,967 | 0 | 2,125 | 0.194 |
 | PS4 | 10,967 | 0 | 1,915 | 0.175 |
 | EP1 | 10,967 | 0 | 1,576 | 0.144 |
+
 
 - Se excluyeron tres individuos (> 30% MD): `AN4` | `LI15` | `PS3`
