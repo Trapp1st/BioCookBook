@@ -24,6 +24,7 @@ Para checar número de loci y SNPs por cada -p:
 ```bash
 grep -H "^Kept" populations/RF53_m3M5n6_p*/populations.log
 ```
+---
 
 **Results**
 
