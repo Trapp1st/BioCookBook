@@ -100,3 +100,15 @@ Se remueve de cada VCF los individuos con más missing data. Se produce un VCF n
 for p in 4 5 6; do vcftools --vcf RF53_m3M5n6_p${p}/populations.snps.vcf --remove lista.txt --recode --recode-INFO-all --out RF53_m3M5n6_p${p}/clean50; done
 ```
 
+`grep` lee los 3 archivos:
+
+```bash
+grep -H "kept" RF53_m3M5n6_p*/clean50.log
+```
+
+| `-p` | Individuos antes | Individuos conservados | Sitios (SNPs) conservados |
+|---|---|---|---|
+| 4 | 53 | 50 | 28,995 de 28,995 |
+| 5 | 53 | 50 | 20,522 de 20,522 |
+| 6 | 53 | 50 | 10,967 de 10,967 |
+
