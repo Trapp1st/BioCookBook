@@ -84,7 +84,7 @@ Los datos faltantes suben al bajar `-p`.
 
 - Se excluyeron tres individuos (> 30% MD): `AN4` | `LI15` | `PS3`
 
-En /populations:
+En `/populations`:
 
 ```bash
 printf "AN4\nLI15\nPS3\n" > lista.txt
