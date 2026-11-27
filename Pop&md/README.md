@@ -1,4 +1,4 @@
-## Post-optimización de parámetros con RadStackshelpR
+## Post-optimización de parámetros
 
 Corremos un populations con filtros:
 
