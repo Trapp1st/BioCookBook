@@ -42,3 +42,18 @@ grep -H "^Kept" populations/RF53_m3M5n6_p*/populations.log
 
 ## VCF tools
 
+Calculo los datos faltantes primeramente por individuo para las tres corridas (-p 4,5,6).
+
+```bash
+for p in 4 5 6; do vcftools --vcf RF53_m3M5n6_p${p}/populations.snps.vcf --missing-indv --out RF53_m3M5n6_p${p}/miss; done
+```
+El archivo `.imiss` es el output, el cual muestra la fracción de genotipos faltantes por individuo.
+
+Para ver los peores individuos con mayor missing data de cada corrida:
+
+```bash
+for p in 4 5 6; do echo "== p$p"; sort -k5,5nr RF53_m3M5n6_p${p}/miss.imiss | head -10; done
+```
+¿Qué se observó?
+
+`-p 6` mostró un menor número de individuos con datos faltantes.
