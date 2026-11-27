@@ -94,6 +94,8 @@ printf "AN4\nLI15\nPS3\n" > lista.txt
 cat lista.txt
 ```
 
+Se remueve de cada VCF los individuos con más missing data. Se produce un VCF nuevo con 50 individuos y los mismos SNPs:
+
 ```bash
 for p in 4 5 6; do vcftools --vcf RF53_m3M5n6_p${p}/populations.snps.vcf --remove lista.txt --recode --recode-INFO-all --out RF53_m3M5n6_p${p}/clean50; done
 ```
