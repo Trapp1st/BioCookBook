@@ -54,7 +54,9 @@ Para ver los peores individuos con mayor missing data de cada corrida:
 ```bash
 for p in 4 5 6; do echo "== p$p"; sort -k5,5nr RF53_m3M5n6_p${p}/miss.imiss | head -10; done
 ```
-¿Qué se observó?
+**¿Qué se observó?**
+
+Los datos faltantes suben al bajar `-p`.
 
 `-p 6` mostró un menor número de individuos con datos faltantes.
 
@@ -72,3 +74,5 @@ for p in 4 5 6; do echo "== p$p"; sort -k5,5nr RF53_m3M5n6_p${p}/miss.imiss | he
 | PS11 | 10,967 | 0 | 2,125 | 0.194 |
 | PS4 | 10,967 | 0 | 1,915 | 0.175 |
 | EP1 | 10,967 | 0 | 1,576 | 0.144 |
+
+- Se excluyeron tres individuos (> 30% MD): `AN4` | `LI15` | `PS3`
