@@ -58,6 +58,8 @@ Para ver los peores individuos con mayor missing data de cada corrida:
 ```bash
 for p in 4 5 6; do echo "== p$p"; sort -k5,5nr RF53_m3M5n6_p${p}/miss.imiss | head -10; done
 ```
+---
+
 **¿Qué se observó?**
 
 Los datos faltantes suben al bajar `-p`.
@@ -81,3 +83,18 @@ Los datos faltantes suben al bajar `-p`.
 
 
 - Se excluyeron tres individuos (> 30% MD): `AN4` | `LI15` | `PS3`
+
+En /populations:
+
+```bash
+printf "AN4\nLI15\nPS3\n" > lista.txt
+```
+
+```bash
+cat lista.txt
+```
+
+```bash
+for p in 4 5 6; do vcftools --vcf RF53_m3M5n6_p${p}/populations.snps.vcf --remove lista.txt --recode --recode-INFO-all --out RF53_m3M5n6_p${p}/clean50; done
+```
+
